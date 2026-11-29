@@ -16,7 +16,7 @@ export default function Page() {
         alt="UBC BIoT"
         className={styles.home_logo}
         />
-        <p>Known as “UBC’s beer-brewing design team”, Biological Internet of Things (BIoT) has expanded to include a variety of projects in process control, R&D, and automation, including building a miniature chemical plant for the ChemE Cube competition, IoT process automation devices, and experimental research projects in food technology like making glow-in-the-dark beer.</p>
+        <p>Known as UBC's ChemE Cube team, Biological Internet of Things (BIoT) designs and builds a chemical plant within a cubic foot for the annual ChemE Cube competition hosted by the American Institute of Chemical Engineers (AIChE). The team also works on R&D projects in biological processes and instrumentation.</p>
       </div>
     </div>
     <h1>Meet the Subteams</h1>
