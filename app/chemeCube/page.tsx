@@ -2,7 +2,7 @@ import BasicArticle from "@/src/components/BasicArticle";
 import Biofluorescent_Beer from "../../src/images/project_images/glow_in_the_darkbeer_project.jpg";
 import ChemE_Cube_Banner from "../../src/images/minneapolis2026/chemecube-teamphoto.jpg";
 import ChemE_Cube from "../../src/images/minneapolis2026/cube-pose.jpg";
-import ChemE_Cube_Pose from "../../src/images/project_images/cheme_cube/cube-pose.jpg";
+import ChemE_Cube_AIChE from "../../src/images/minneapolis2026/aiche-pose.jpg";
 
 export default function page() {
     return(
@@ -14,7 +14,7 @@ export default function page() {
             team={["ChemE Cube Team"]}
             image1={ChemE_Cube}
             image2 = {ChemE_Cube_Banner}
-            image3 = {ChemE_Cube_Pose} />
+            image3 = {ChemE_Cube_AIChE} />
         </div>
     );
 
