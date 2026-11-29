@@ -12,8 +12,8 @@ import LeftArrows from "../src/images/logo_images/left_arrows.png";
 import Leaf from "../src/images/logo_images/half_leaf.png";
 
 export default function Page() {
-  const beerRnD = subteamsDescription.slice(0, 3);
-  const chemECube = subteamsDescription.slice(3);
+  const beerRnD = subteamsDescription.slice(0, 1);
+  const chemECube = subteamsDescription.slice(1);
 
   subteamsDescription
   return (
@@ -70,11 +70,11 @@ export default function Page() {
     {/*Meet the Subteams, R&D claims first three subteams in subteamsDescription list while ChemE Cube claims the rest*/}
     <h1>Meet the Subteams</h1>
     
-    <h2 style={{ marginTop: '80px' }}>ChemE Cube Competition Team</h2>
+    <h2 style={{ marginTop: '80px' }}>ChemE Cube Competition Teams</h2>
     {chemECube.map((item,index) => (
       <SubteamHomepageCard key={index} image={item.image} description={item.description} title={item.title} color = {item.color}/>
     ))}
-    <h2>R&D Team</h2>
+    <h2>R&D Teams</h2>
     {beerRnD.map((item,index) => (
       <SubteamHomepageCard key={index} image={item.image} description={item.description} title={item.title} color = {item.color}/>
     ))}

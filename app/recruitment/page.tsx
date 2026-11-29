@@ -13,7 +13,7 @@ export default function page() {
     <main className={styles.container}>
       {/*Conditional display*/}
       {applicationOpen ? (
-        <h1>Applications For The 2026/27 Cycle Are <span>OPEN</span></h1>
+        <h1>Applications For The 2026/27 Cycle Are <span>CLOSED</span></h1>
       ) : (
         <>
           <h1>Applications Closed</h1>
@@ -38,7 +38,7 @@ export default function page() {
       </div>
       {applicationOpen && <>
         <h3>Apply Here!</h3>
-        <h3>↓↓↓↓↓↓↓↓↓↓</h3>
+        <h3>↓</h3>
       </>}
 
       {/*Conditional display*/}
