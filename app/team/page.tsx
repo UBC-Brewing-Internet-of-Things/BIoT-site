@@ -27,7 +27,19 @@ export default function page() {
         ))}
       </div>
       <hr className={styles.rectangle} />
-      <h1 className={styles.header}>Beer R&D Team</h1>
+      <h1 className={styles.header}>ChemE Cube Team</h1>
+      <div className={styles.subteams} style={{ marginBottom: 0 }}>
+        {subteams.Cheme.map((item, index) => (
+          <TeamCard
+            key={index}
+            name={item.name}
+            role={item.role}
+            peopleImages={item.peopleImages}
+          />
+        ))}
+      </div>
+      <hr className={styles.rectangle} />
+      <h1 className={styles.header}>R&D Team</h1>
       <h2 className={styles.subtitle}>Instrumentation Subteam</h2>
       <div className={styles.subteams}>
         {subteams.Instrumentation.map((item, index) => (
@@ -53,18 +65,6 @@ export default function page() {
       <h2 className={styles.subtitle}>Lab Subteam</h2>
       <div className={styles.subteams}>
         {subteams.Lab.map((item, index) => (
-          <TeamCard
-            key={index}
-            name={item.name}
-            role={item.role}
-            peopleImages={item.peopleImages}
-          />
-        ))}
-      </div>
-      <hr className={styles.rectangle} />
-      <h1 className={styles.header}>ChemE Cube Team</h1>
-      <div className={styles.subteams} style={{ marginBottom: 0 }}>
-        {subteams.Cheme.map((item, index) => (
           <TeamCard
             key={index}
             name={item.name}

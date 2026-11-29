@@ -6,7 +6,7 @@ import Image from "next/image";
 import Biofluorescent_Beer from "../src/images/project_images/biofluorescent_beer.jpg";
 import Link from "next/link";
 import CurrentProjectCard from "@/src/components/CurrentProjectCard";
-import ChemE_Cube from "../src/images/project_images/cheme_cube/cheme_cube_cad.png";
+import ChemE_Cube from "../src/images/minneapolis2026/cube-pose.jpg";
 import RightArrows from "../src/images/logo_images/right_arrows.png";
 import LeftArrows from "../src/images/logo_images/left_arrows.png";
 import Leaf from "../src/images/logo_images/half_leaf.png";
@@ -53,13 +53,13 @@ export default function Page() {
       <div className = {styles.projectsButtonContainer}>
         <div className = {styles.projects}>
           <CurrentProjectCard
+          title="ChemE Cube 2026"
+          description="Miniature direct air capture plant prototype for the 6th Annual ChemE Cube Competition."
+          image={ChemE_Cube} link = "/chemeCube"/>
+          <CurrentProjectCard
           title="Biofluorescent Beer"
           description="Engineering yeast to produce glow-in-the-dark beer using green fluorescent protein."
           image={Biofluorescent_Beer} link = "/biofluorescentBeer"/> 
-          <CurrentProjectCard
-          title="ChemE Cube"
-          description=" 1 cubic foot plant that solves direct air capture and regeneration"
-          image={ChemE_Cube} link = "/chemeCube"/>
 
         </div>
         <Link className={styles.exploreButton} href="/projects">
